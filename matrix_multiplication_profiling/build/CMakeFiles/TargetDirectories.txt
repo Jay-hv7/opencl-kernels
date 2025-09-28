@@ -1,0 +1,3 @@
+C:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling/build/CMakeFiles/matrix_multiplication_profiling.dir
+C:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling/build/CMakeFiles/ALL_BUILD.dir
+C:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling/build/CMakeFiles/ZERO_CHECK.dir

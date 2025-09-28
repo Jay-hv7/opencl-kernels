@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Jay_projects\opencl-kernel-resources\matrix_multiplication_profiling\build\CMakeFiles\bda4335e39afc2bef389469f8a5ddcb7\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CB5FCCD9-B23E-3633-84C3-32CF92244ECC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

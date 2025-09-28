@@ -1,0 +1,10 @@
+^C:\JAY_PROJECTS\COURSERA-OPENCL\FIRST\BUILD\CMAKEFILES\16231B69733F4308AE556F74472C7814\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Jay_projects/coursera-opencl/first -BC:/Jay_projects/coursera-opencl/first/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Jay_projects/coursera-opencl/first/build/first.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

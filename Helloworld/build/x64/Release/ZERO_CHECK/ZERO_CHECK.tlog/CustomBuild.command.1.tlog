@@ -1,0 +1,10 @@
+^C:\JAY_PROJECTS\OPENCL-KERNEL-RESOURCES\HELLOWORLD\BUILD\CMAKEFILES\EAF2E45D7EDE33BD874BB2DF2E801D4E\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Jay_projects/opencl-kernel-resources/Helloworld -BC:/Jay_projects/opencl-kernel-resources/Helloworld/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Jay_projects/opencl-kernel-resources/Helloworld/build/Helloworld.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

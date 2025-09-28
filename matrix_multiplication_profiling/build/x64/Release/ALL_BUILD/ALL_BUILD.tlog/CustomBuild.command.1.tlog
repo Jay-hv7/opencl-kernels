@@ -1,0 +1,10 @@
+^C:\JAY_PROJECTS\OPENCL-KERNEL-RESOURCES\MATRIX_MULTIPLICATION_PROFILING\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling -BC:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling/build --check-stamp-file C:/Jay_projects/opencl-kernel-resources/matrix_multiplication_profiling/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,2 @@
+- http://thebeardsage.com/opencl-vs-cuda-terminology/
+- https://registry.khronos.org/OpenCL/specs/3.0-unified/html/OpenCL_API.html#_querying_platform_info

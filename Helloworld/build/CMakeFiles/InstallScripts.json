@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Jay_projects/opencl-kernel-resources/Helloworld/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

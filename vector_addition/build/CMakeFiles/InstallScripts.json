@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Jay_projects/opencl-kernel-resources/vector_addition/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

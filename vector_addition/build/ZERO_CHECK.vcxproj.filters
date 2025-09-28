@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Jay_projects\opencl-kernel-resources\vector_addition\build\CMakeFiles\7f4f86d1ff7a24663cc80fe6f6610777\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{77B9F0A5-BC9C-3B23-9748-D48776AF7C4D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

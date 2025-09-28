@@ -1,0 +1,3 @@
+C:/Jay_projects/opencl-kernel-resources/Helloworld/build/CMakeFiles/Helloworld.dir
+C:/Jay_projects/opencl-kernel-resources/Helloworld/build/CMakeFiles/ALL_BUILD.dir
+C:/Jay_projects/opencl-kernel-resources/Helloworld/build/CMakeFiles/ZERO_CHECK.dir

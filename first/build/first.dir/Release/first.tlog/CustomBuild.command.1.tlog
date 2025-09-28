@@ -1,0 +1,10 @@
+^C:\JAY_PROJECTS\COURSERA-OPENCL\FIRST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Jay_projects/coursera-opencl/first -BC:/Jay_projects/coursera-opencl/first/build --check-stamp-file C:/Jay_projects/coursera-opencl/first/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

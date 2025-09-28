@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Jay_projects\coursera-opencl\first\build\CMakeFiles\16231b69733f4308ae556f74472c7814\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3DABAF48-3358-30E3-BE57-60D7C33C442E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
